@@ -37,12 +37,12 @@ footer{background:#f3f5f9;padding:20px 0 40px;font-size:14px}
 <main id="pick"><div class="w"><h2>診断で出たタイプはどれですか？</h2><div id="types"></div></div></main>
 <div id="app" hidden>
 <div class="who"><div class="w"><span><small id="tn"></small><b id="ts"></b></span><button id="chg">タイプを変える</button></div></div>
-<nav><div role="tablist" id="tabs"></div></nav>
-<section id="s0" role="tabpanel"><div class="w"><h2 tabindex="-1">出すまでの7つの手順</h2><p>1日30分で、1〜2週間が目安です。1日で終わらない手順は、次の日に続きをしてください。</p><p id="prog"></p><div id="days"></div></div></section>
-<section id="s1" role="tabpanel"><div class="w"><h2 tabindex="-1">無料部分の完成例</h2><p>読む人に「自分のことだ」と気づいてもらう所です。例の出来事を、自分にあったことへ変えてください。</p><h3>題名</h3><div class="box" id="nt"></div><h3>書き出し</h3><div class="box aft" id="op"></div><button class="go" data-c="op">書き出しをコピー</button><h3>ここをまねする</h3><ul class="why"><li>最初の3行は、困っている場面だけを書く。自己紹介はあとにする</li><li>使えることを1つ、無料で全部渡す。隠すほど、中身を信じてもらいにくくなる</li><li>最後に、このあと何が読めるかを1行書く。その下に有料ラインを置く</li></ul><h3>自分用に変える順番</h3><ul class="why"><li>1. 自分が困った日を1つ選ぶ。時間、場所、言われた言葉を書く</li><li>2. そのときにした間違いを1つ書く</li><li>3. 今ならすることを1つ書く</li></ul></div></section>
-<section id="s2" role="tabpanel"><div class="w"><h2 tabindex="-1">目次と、書くこと</h2><p>題名と読む人を入れると、下の型が変わります。noteに貼って、かっこの中を埋めてください。</p><div class="f"><label class="all">題名<textarea id="ft" rows="2"></textarea></label><label class="all">読む人<textarea id="fw" rows="2"></textarea></label><label class="all">読んだあとに、できること<textarea id="fg" rows="2" placeholder="例：断る返事を、5分以内に送れる"></textarea></label></div><div class="box" id="li"></div><button class="go" data-c="li">目次の型をコピー</button><h3>出す前に見る所</h3><ul class="why"><li>自分が実際にしたことだけを書いている</li><li>家族、友だち、職場の人がだれかわからない</li><li>有料部分に、すぐ使える物が1つある</li><li>スマホで読んで、途中で止まらない</li></ul></div></section>
-<section id="s3" role="tabpanel"><div class="w"><h2 tabindex="-1">知らせる文と、お願いの文</h2><p>一度に全部は使いません。1日に1つで十分です。</p><div id="reps" style="margin-top:14px"></div></div></section>
-<section id="s4" role="tabpanel"><div class="w"><h2 tabindex="-1">値段と手取り</h2><p>カードで買ってもらったときの目安です。払い方によって、引かれる額は変わります。</p><div class="f"><label>値段（円）<input id="cp" type="number" inputmode="numeric" min="100" step="10"></label><label>売れた数<input id="cm" type="number" inputmode="numeric" min="0"></label></div><div class="sum" aria-live="polite"><div><span>1本の手取り</span><b id="r1"></b></div><div><span>合計</span><b id="r2"></b></div><div><span>1回振り込んだあと</span><b id="r3"></b></div></div><h3>値段を上げる順番</h3><ul class="why"><li>最初は500円。買った人の感想を聞くための値段です</li><li>感想が3つ集まったら、足りない所を書き足して980円</li><li>そのあとは、記入例や使える物を足したときに上げる。日にちだけでは上げない</li><li>値段を上げる前に、いつ、いくらになるかを先に知らせる</li></ul></div></section>
+<p id="ng" role="status" hidden style="background:#ffd873;border-radius:14px;padding:12px 16px;width:min(100% - 40px,600px);margin:12px auto">この画面では、入れた文を保存できません。閉じる前にコピーして、スマホのメモに残してください。</p><nav><div role="tablist" id="tabs"></div></nav>
+<section id="s0" role="tabpanel"><div class="w"><h2 tabindex="-1">出すまでの7つの手順</h2><p>最初の1本を出す所までは、このキットだけで進められます。毎日30分なら1〜2週間、週3回なら3〜4週間が目安です。過ぎても大丈夫です。</p><p id="prog"></p><div id="days"></div></div></section>
+<section id="s1" role="tabpanel"><div class="w"><h2 tabindex="-1">無料部分の書き出し例</h2><p>読む人に「自分のことだ」と気づいてもらう所です。自分の最初の3行を、スマホのメモに書いてみてください。</p><h3>題名</h3><div class="box" id="nt"></div><h3>書き出し</h3><div class="box aft" id="op"></div><button class="go" data-c="op">書き出しをコピー</button><h3>この続きに、無料で見せるもの</h3><p id="fr"></p><h3>ここをまねする</h3><ul class="why"><li>最初の3行は、困っている場面だけを書く。自己紹介はあとにする</li><li>使えることを1つ、無料で最後まで見せる。読む人が中身を確かめられる</li><li>最後に、このあと何が読めるかを1行書く。その下に有料ラインを置く</li></ul><h3>自分用に変える順番</h3><ul class="why"><li>1. 自分が困った日を1つ選ぶ。時間、場所、言われた言葉を書く</li><li>2. そのときにした間違いを1つ書く</li><li>3. 今ならすることを1つ書く</li></ul></div></section>
+<section id="s2" role="tabpanel"><div class="w"><h2 tabindex="-1">目次と、書くこと</h2><p>題名と読む人を入れると、下の型が変わります。noteに貼って、かっこの中を埋めてください。同じブラウザで開けば、入れた文は残ります。閉じる前にコピーしておくと安心です。</p><div class="f"><label class="all">題名<textarea id="ft" rows="2"></textarea></label><label class="all">読む人<textarea id="fw" rows="2"></textarea></label><label class="all">読んだあとに、できること<textarea id="fg" rows="2" placeholder="例：断る返事を、5分以内に送れる"></textarea></label></div><div class="box" id="li"></div><button class="go" data-c="li">目次の型をコピー</button><h3>出す前に見る所</h3><ul class="why"><li>自分が実際にしたことだけを書いている</li><li>家族、友だち、職場の人がだれかわからない</li><li>有料部分に、すぐ使える物が1つある</li><li>スマホで読んで、途中で止まらない</li><li>noteの公開画面で、値段と、有料部分が始まる場所を見た。下書きを閉じると消えることがあるので、公開の直前に見る</li></ul></div></section>
+<section id="s3" role="tabpanel"><div class="w"><h2 tabindex="-1">知らせる文と、お願いの文</h2><p>一度に全部は使いません。1日に1つで十分です。「目次」で題名を変えると、ここの題名も変わります。</p><div id="reps" style="margin-top:14px"></div></div></section>
+<section id="s4" role="tabpanel"><div class="w"><h2 tabindex="-1">値段と手取り</h2><p>カードで買ってもらったときの目安です。払い方によって、引かれる額は変わります。</p><div class="f"><label>値段（円）<input id="cp" type="number" inputmode="numeric" min="100" step="10"></label><label>売れた数<input id="cm" type="number" inputmode="numeric" min="0"></label></div><div class="sum" aria-live="polite"><div><span>1本の手取り</span><b id="r1"></b></div><div><span>合計</span><b id="r2"></b></div><div><span>1回振り込んだあと</span><b id="r3"></b></div></div><p style="font-size:15px;margin-top:12px">振り込みを申請できるのは、売上が合計1,000円以上になってからです。最初のうちは、ためておいて大丈夫です。</p><h3>値段を上げる順番</h3><ul class="why"><li>最初は500円。買った人の感想を聞くための値段です</li><li>感想が3つ集まったら、足りない所を書き足して980円</li><li>そのあとは、記入例や使える物を足したときに上げる。日にちだけでは上げない</li><li>値段を上げる前に、いつ、いくらになるかを、noteのいちばん上に書く</li></ul></div></section>
 <section id="s5" role="tabpanel"><div class="w"><h2 tabindex="-1">AIプロンプト</h2><p>1つ目は、診断のページの「自分にしか書けないテーマを見つける」のあと、同じ会話に貼ってください。</p><h3>質問に答えながら、下書きを作る</h3><button class="go" data-c="q1">プロンプトをコピー</button><details class="rep" style="margin-top:12px"><summary>中身を見る</summary><pre id="q1">さっき選んだテーマで、noteの下書きを作ります。いきなり全部を書かず、私に質問しながら進めてください。
 
 1. 題名、読む人、読んだあとにできることを、私に確認する
@@ -63,20 +63,23 @@ footer{background:#f3f5f9;padding:20px 0 40px;font-size:14px}
 【題名】ここに書く
 【値段】ここに書く
 【出してからの日数】ここに書く
-【ビュー（見られた回数）】ここに書く
+【期間】先週の月曜から日曜、のように書く
+【表示された回数（インプレッション）】ここに書く。わからなければ「わからない」
+【開かれた回数（ページビュー）】ここに書く。わからなければ「わからない」
 【売れた数】ここに書く
-【もらった感想や質問】名前を消して、そのまま貼る
+【前の週の、同じ3つの数】ここに書く。なければ「なし」
+【もらった感想や質問】そのまま貼らず、どこで困っていたかを自分の言葉で短く書く
 【書いて疲れた所】ここに書く
 
 次の順で教えてください。
-1. 感想の中で、いちばん役に立ったとわかる言葉。そのまま抜き出す
+1. 感想からわかる、役に立った所と、止まった所。なければ「まだない」
 2. 直すのは「題名」「無料部分」「中身」「知らせ方」のどれか。1つ選んで、理由も書く
 3. 選んだ所の直し方を3案
 4. 今週やることを1つ
 
-ビューが100回より少ないときは、内容が悪いと決めつけないでください。数字だけではわからないことは、わからないと書いてください。</pre></details></div></section>
+数字が少ないときは、内容が悪いと決めつけないでください。1人増えるだけで割合が大きく変わるからです。数字だけではわからないことは、わからないと書いてください。</pre></details></div></section>
 </div>
-<footer><div class="w"><p><b>やまゆう</b>　本業は会社員です。カウンセラー・コーチとして、内向型HSPの相談を500人以上から受けてきました。副業として別の名義で書いた占いのnoteは、2026年1〜10月に1,001件購入されました。</p><p style="margin-top:10px">手取りは、カード払いの事務手数料5%と、残りの10%を引いた額です。振り込みのたびに270円が引かれます（2026年12月に確認）。会社に勤めている人は、出す前に就業規則を見てください。収入を約束するものではありません。</p></div></footer>
+<footer><div class="w"><p><b>やまゆう</b>　本業は会社員です。カウンセラー・コーチとして、内向型HSPの相談を500人以上から受けてきました。副業として別の名義で販売した占いのnoteは、2026年1〜10月に合計1,001件購入されました（個別の商品やまとめ売りも含みます）。</p><p style="margin-top:10px">手取りは、カード払いの事務手数料5%と、残りの10%を引いた額です。振り込みのたびに270円が引かれます（2026年12月に確認）。会社に勤めている人は、出す前に就業規則を見てください。収入を約束するものではありません。</p></div></footer>
 <script>
 {
 const T=[
@@ -165,33 +168,34 @@ ot:[['人に教えると疲れる人の、伝え方メモ','1回に教えるこ�
 
 const $=i=>document.getElementById(i),NM=['手順','書き出し','目次','告知','値段','AI'],KEY='yamayuu-note-kit';
 let S={t:null,done:{},f:{}};try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.done&&v.f)S=v}catch{}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}},yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',num=(i,d)=>{const v=parseFloat($(i).value);return v>=0?v:d};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{$('ng').hidden=false}},yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',num=(i,d)=>{const v=parseFloat($(i).value);return v>=0?v:d};
 const li=a=>a.map(x=>'<li>'+x+'</li>').join(''),dot=a=>a.map(x=>'・'+x).join('\n');
 $('types').innerHTML=T.map((t,i)=>'<button data-t="'+i+'">'+t.n+'</button>').join('');
 $('tabs').innerHTML=NM.map((n,i)=>'<button role="tab" data-i="'+i+'" aria-controls="s'+i+'">'+n+'</button>').join('');
 function tab(i,focus){NM.forEach((_,k)=>{$('s'+k).hidden=k!==i});document.querySelectorAll('#tabs button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));
  if(focus){const y=document.querySelector('nav').offsetTop;if(scrollY>y)scrollTo(0,y);$('s'+i).querySelector('h2').focus({preventScroll:true})}}
 function listing(){const m=N[S.t],v=i=>$(i).value.trim();$('li').textContent=(v('ft')||m.t)+'\n\n【このnoteを読んでほしい人】\n'+(v('fw')||m.who)+'\n\n【読んだあとに、できること】\n'+(v('fg')||'（1つだけ書く）')+'\n\n【無料部分】\n（困った日のこと。時間、場所、言われた言葉）\n（すぐ使えることを1つ）\n（この先に書いてあること）\n\n―― ここに有料ライン ――\n\n'+m.toc.map((x,i)=>(i+1)+'. '+x+'\n（'+['前の自分は、何に困っていたか。だめだった方法も書く','最初にすること。1文に1つだけ','次にすること。迷いやすい所の写真や例を入れる','うまくいかない日の直し方','記入した例と、読んだ人が使える物'][i]+'）').join('\n\n')+'\n\n【おわりに】\n（今日することを1つだけ書く）\n（感想の送り方を1行）'}
-function calc(){const p=Math.floor(num('cp',0)),a=Math.floor(p*.05),t=p-a-Math.floor((p-a)*.1),n=num('cm',0);$('r1').textContent=yen(t);$('r2').textContent=yen(t*n);$('r3').textContent=yen(Math.max(0,t*n-270))}
-function days(){const m=N[S.t],d=S.done[S.t]||(S.done[S.t]=[]),L=[['テーマを自分の話に変える','「書き出し」を開いて、完成例を読む。自分にも似た日があったかを思い出して、1つ書く'],['材料を並べる',m.mv[0]],['目次を決める','「目次」に題名と読む人を入れる。5つの見出しのうち、書けそうな所に丸をつける'],['無料部分を書く','300字くらいで止める。すぐ使えることを1つ入れる'],['有料部分を書く','丸をつけた見出しから書く。'+m.rest+'。足りない所は空けておいて、最後まで1回通す'],['1人に読んでもらう','「告知」の1つ目の文を送る。返事を待つ間に、見出し画像を題名の文字だけで作る'],['500円で出す','わからない所を1つ直して公開する。怖い日は、下書きのまま値段だけ決める']];
+function calc(){const p=Math.floor(num('cp',0)),a=Math.floor(p*.05),t=p-a-Math.floor((p-a)*.1),n=num('cm',0);$('r1').textContent=yen(t);$('r2').textContent=yen(t*n);$('r3').textContent=p*n<1000?'まだ申請できません':yen(Math.max(0,t*n-270))}
+function days(){const m=N[S.t],d=S.done[S.t]||(S.done[S.t]=[]),L=[['テーマを自分の話に変える','「書き出し」を開いて、例を読む。自分にも似た日があったかを思い出して、最初の3行をメモに書く'],['材料を並べる',m.mv[0]],['目次を決める','「目次」に題名と読む人を入れる。5つの見出しのうち、書けそうな所に丸をつける'],['無料部分を書く','300字くらいで止める。すぐ使えることを1つ入れる'],['有料部分を書く','丸をつけた見出しから書く。'+m.rest+'。足りない所は空けておいて、最後まで1回通す'],['1人に読んでもらう','「告知」の1つ目の文を送る。返事を待つ間に、見出し画像を題名の文字だけで作る'],['500円で出す','わからない所を1つ直す。値段と、有料部分が始まる場所を見てから公開する。怖い日は、下書きのまま値段だけ決める']];
  $('days').innerHTML=L.map((x,i)=>'<label><input type="checkbox" data-d="'+i+'"'+(d.includes(i)?' checked':'')+'><span><b>'+(i+1)+'つ目　'+x[0]+'</b>'+x[1]+'</span></label>').join('');prog()}
 function prog(){const n=S.done[S.t].length;$('prog').textContent=n===7?'7つ全部できました。最初の1本、おつかれさまでした。':'7つのうち、'+n+'つできました'}
-const R=m=>[['1人に、先に読んでもらう','「'+m.t+'」という短いnoteを書いています。出す前に、1人だけ先に読んでもらえませんか？\n教えてほしいのは、わからなかった所を1つだけです。感想は、ひとことで大丈夫です。'],
-['Threadsで知らせる（困っている場面から）',m.op.split('\n\n')[0]+'\n\n同じ日がある人に向けて、「'+m.t+'」を書きました。\n中身は、'+m.what+'です。'],
+const R=(m,T0)=>{const own=T0!==m.t;m={...m,t:T0};return [['1人に、先に読んでもらう','「'+m.t+'」という短いnoteを書いています。出す前に、1人だけ先に読んでもらえませんか？\n教えてほしいのは、わからなかった所を1つだけです。感想は、ひとことで大丈夫です。'],
+['Threadsで知らせる（困っている場面から）',(own?'（自分が困った場面を、2〜3行）':m.op.split('\n\n')[0])+'\n\n同じ日がある人に向けて、「'+m.t+'」を書きました。\n中身は、'+(own?'（入れた物を1つ）':m.what)+'です。'],
 ['Threadsで知らせる（書いた理由から）','ずっと、自分だけができないと思っていたことがあります。\n（ここに、自分が困っていたことを1行）\n\n何度か失敗して、今はこうしています。\n（ここに、していることを1つ）\n\nくわしい手順をnoteにまとめました。題名は「'+m.t+'」です。'],
 ['買ってくれた人に、感想をお願いする','読んでくださって、ありがとうございます。\n1つだけ教えてください。いちばん使えそうだった所は、どこでしたか？\nわかりにくかった所でもうれしいです。次に直します。'],
 ['感想を紹介してよいか聞く','感想をありがとうございます。何度も読みました。\nこの言葉を、名前を出さずにnoteのページで紹介してもいいですか？\n気になる所があれば、その部分は載せません。'],
-['値段を上げる前に知らせる','「'+m.t+'」に、（足した内容）を書き足しました。\n○月○日から、値段を○円に変えます。\nそれまでは今の値段です。先に買ってくれた人は、足した所もそのまま読めます。']];
+['値段を上げる前に知らせる','「'+m.t+'」に、（足した内容）を書き足しました。\n○月○日から、値段を○円に変えます。\nそれまでは今の値段です。先に買ってくれた人は、足した所もそのまま読めます。']]};
+function reps(){const m=N[S.t],o=[...document.querySelectorAll('#reps details')].map(d=>d.open);$('reps').innerHTML=R(m,$('ft').value.trim()||m.t).map((x,n)=>'<details class="rep"'+(o[n]?' open':'')+'><summary>'+x[0]+'</summary><div class="in"><div class="box" id="m'+n+'">'+x[1].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div><button class="go" data-c="m'+n+'">この文をコピー</button></div></details>').join('')}
 function open_(i){S.t=i;save();const t=T[i],m=N[i];$('pick').hidden=true;$('app').hidden=false;$('tn').textContent=t.n;$('ts').textContent=m.t;
  days();$('nt').textContent=m.t;$('op').textContent=m.op;const f=S.f[i]||{};$('ft').value=f.ft??m.t;$('fw').value=f.fw??m.who;$('fg').value=f.fg??'';listing();
- $('cp').value=500;$('cm').value=3;calc();
- $('reps').innerHTML=R(m).map((x,n)=>'<details class="rep"><summary>'+x[0]+'</summary><div class="in"><div class="box" id="m'+n+'">'+x[1]+'</div><button class="go" data-c="m'+n+'">この文をコピー</button></div></details>').join('');tab(0)}
+ $('cp').value=f.cp??500;$('cm').value=f.cm??3;calc();$('fr').textContent=m.mv[1].split('。')[1]+'。';
+ reps();tab(0)}
 $('types').onclick=e=>{const b=e.target.closest('button');if(b){open_(+b.dataset.t);scrollTo(0,0)}};
 $('chg').onclick=()=>{$('app').hidden=true;$('pick').hidden=false;scrollTo(0,0)};
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(b)tab(+b.dataset.i,1)};
 $('days').onchange=e=>{const i=+e.target.dataset.d,d=S.done[S.t];e.target.checked?d.push(i):d.splice(d.indexOf(i),1);save();prog()};
-for(const i of['ft','fw','fg'])$(i).oninput=()=>{(S.f[S.t]??={})[i]=$(i).value;save();listing()};
-$('cp').oninput=$('cm').oninput=calc;
+for(const i of['ft','fw','fg'])$(i).oninput=()=>{(S.f[S.t]??={})[i]=$(i).value;save();listing();reps()};
+for(const i of['cp','cm'])$(i).oninput=()=>{(S.f[S.t]??={})[i]=$(i).value;save();calc()};
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const x=$(b.dataset.c),l=b.dataset.l??=b.textContent;try{await navigator.clipboard.writeText(x.textContent);b.textContent='コピーしました'}catch{const d=x.closest('details');if(d)d.open=true;const r=document.createRange();r.selectNodeContents(x);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='選んだ文字を長押しでコピーできます'}setTimeout(()=>b.textContent=l,2500)});
 const q=new URLSearchParams(location.search).get('t');if(/^[0-7]$/.test(q||''))open_(+q);else if(T[S.t])open_(S.t);
 }
