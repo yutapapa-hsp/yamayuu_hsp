@@ -40,12 +40,12 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .arc span{position:absolute;width:44px;height:44px;border-radius:50%;margin:-22px;background:#ff8a4c;transition:left .7s,top .7s,background .7s}
 #q .t{display:flex;justify-content:space-between;font-size:15px;font-weight:700}
 #q p{margin:10px 0 2px;white-space:pre-line}#q h2{font-size:clamp(21px,5.6vw,26px);line-height:1.5;margin:10px 0 18px;text-wrap:balance}
-#o button{display:block;width:100%;text-align:left;background:#fff;color:#1d2547;border:2px solid #fff;border-radius:18px;padding:14px 18px;margin:0 0 10px;line-height:1.6;min-height:56px}
+#o button{word-break:auto-phrase;text-wrap:pretty;display:block;width:100%;text-align:left;background:#fff;color:#1d2547;border:2px solid #fff;border-radius:18px;padding:14px 18px;margin:0 0 10px;line-height:1.6;min-height:56px}
 @media(hover:hover){#o button:hover{border-color:#ff8a4c}}#o button.on{border-color:#1d2547;background:#fff4d6}
 .sub{display:flex;justify-content:space-between;padding:4px 0 32px}.sub button{background:none;border:0;padding:10px 4px;min-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 </style>
 <main id="q" hidden><div class="arc"><span id="sun"></span></div><div class="w">
-<div class="t"><span id="time"></span><span id="num"></span></div><p id="scene"></p><h2 id="ask" tabindex="-1"></h2>
+<div class="t"><span id="time"></span><span id="num"></span></div><p id="scene"></p><h2 id="ask" tabindex="-1" aria-describedby="scene"></h2>
 <div id="o"></div><div class="sub"><button id="back">前にもどる</button><button id="skip">近いものがない</button></div></div></main>
 
 <style>
@@ -75,15 +75,15 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 <main id="r" hidden>
 <div class="head"><div class="w"><small>8タイプのうち、いちばん近かったのは</small><h1 id="name" tabindex="-1"></h1><p id="tal"></p><p id="desc"></p><div class="rea"><b id="reah"></b><ul id="rea"></ul></div></div></div>
 <div class="cond"><div class="w"><h2>才能を、1本のnoteにするなら</h2><p id="sell"></p><dl class="plan"><div><dt>読む人</dt><dd id="who"></dd></div><div><dt>中身</dt><dd id="what"></dd></div><div><dt>最初の値段</dt><dd>500円（カード払いなら、手取り428円）。感想が3つ集まって中身を足したら、980円</dd></div><div><dt>書く時間</dt><dd id="hour"></dd></div></dl><p style="margin-top:14px">これはテーマの例です。自分が実際にやったこと、困って直したことに置きかえてください。</p></div></div>
-<div class="job"><div class="w"><h2>最初の1本を出すまで</h2><ul class="move" id="move"></ul></div></div>
+<div class="job"><div class="w"><h2>最初の1本を出すまで</h2><p style="margin:0 0 14px">今日は、いちばん上の1つだけで大丈夫です。</p><ul class="move" id="move"></ul></div></div>
 <div class="word"><div class="w"><h2>そのまま使える文</h2><h3>無料部分の書き出し</h3><p>例文です。出来事は、自分にあったことに変えてから使ってください。</p><blockquote class="m pre" id="open"></blockquote><button class="go" data-c="open">書き出しをコピー</button><h3>最初の1人に読んでもらう文</h3><blockquote class="m" id="say"></blockquote><button class="go" data-c="say">この文をコピー</button></div></div>
 <div class="ai"><div class="w"><h2>AIと、自分だけのテーマにする</h2><p>診断の答えが入ったプロンプトです。コピーして、ChatGPTやClaudeなど、いつも使っているAIに貼ってください。</p>
-<div class="p"><h3>自分にしか書けないテーマを見つける</h3><p>AIが7つ質問します。これまでの仕事や困ったことから、テーマを自分用に変えます。</p><button class="go" data-c="p1">プロンプトをコピー</button><details><summary>中身を見る</summary><pre id="p1"></pre></details></div>
+<div class="p"><h3>自分にしか書けないテーマを見つける</h3><p>AIが7つ質問します。これまでの仕事や困ったことから、テーマを自分用に変えます。20分くらいかかるので、今日でなくて大丈夫です。</p><button class="go" data-c="p1">プロンプトをコピー</button><details><summary>中身を見る</summary><pre id="p1"></pre></details></div>
 <small>名前や勤め先は入れないでください。AIが書いた体験談は使わず、自分がしたことだけを残してください。</small></div></div>
-<div class="next"><div class="w"><h2>最初のnoteキットをプレゼント</h2><p>テーマが決まると、次は目次と値段で手が止まります。公式LINEに登録した人へ、8タイプ別の専用ページをお渡しします。</p><ul class="gift"><li><b>無料部分の完成例</b>まねする所の説明つき</li><li><b>5つの見出しでできる目次</b>題名と読む人を入れると、書く場所ができる</li><li><b>告知と感想のお願い文</b>売り込みが苦手でも送れる6つの文</li><li><b>手取りの計算と、7つの手順のチェック表</b>AIプロンプトも2つ入っています</li></ul><button class="go line" id="line">公式LINEをひらく</button></div></div>
+<div class="next"><div class="w"><h2>最初のnoteキットをプレゼント</h2><p>テーマが決まると、次は目次と値段で手が止まります。公式LINEに登録した人へ、8タイプ別の専用ページをお渡しします。</p><ul class="gift"><li><b>無料部分の書き出し例</b>まねする所と、続きに書くこと</li><li><b>5つの見出しでできる目次</b>題名と読む人を入れると、書く場所ができる</li><li><b>告知と感想のお願い文</b>売り込みが苦手でも送れる6つの文</li><li><b>手取りの計算と、7つの手順のチェック表</b>AIプロンプトも2つ入っています</li></ul><p>キットの最初の画面で選ぶタイプは「<b id="tn"></b>」です。</p><button class="go line" id="line">公式LINEをひらく</button></div></div>
 <div class="job"><div class="w g"><div><h2>気をつけたいこと</h2><ul id="bad"></ul></div><div><h2>続けるための決めごと</h2><p id="rule"></p></div></div></div>
 <div class="cond"><div class="w"><h2>ほかに書けるテーマ</h2><ul class="steps" id="jobs"></ul></div></div>
-<div class="job"><div class="w"><h2>やまゆうについて</h2><p>本業は会社員です。カウンセラー・コーチとして、内向型HSPの相談を500人以上から受けてきました。自分も、人に合わせて疲れる内向型HSPです。副業として別の名義で書いた占いのnoteは、2026年1〜10月に1,001件購入されました。</p></div></div>
+<div class="job"><div class="w"><h2>やまゆうについて</h2><p>本業は会社員です。カウンセラー・コーチとして、内向型HSPの相談を500人以上から受けてきました。自分も、人に合わせて疲れる内向型HSPです。副業として別の名義で販売した占いのnoteは、2026年1〜10月に合計1,001件購入されました（個別の商品やまとめ売りも含みます）。</p></div></div>
 <div class="cond last"><div class="w"><details class="alt"><summary>人の手伝いから始めたい人へ</summary><p><b id="alt"></b>も、このタイプに向いています。<span id="altw"></span>。ココナラなら<span id="altp"></span>円くらいから始められます。</p><p style="margin-top:12px">僕が売ってきたのは、noteです。スキルを売るサイトで仕事を受けた経験はないので、ここは調べた情報での案内です。</p></details></div></div>
 <div class="foot"><div class="w"><p>値段は、始めやすさから考えた目安です。noteの手取りは、カード払いの事務手数料5%と、残りの10%を引いた額です。振り込みのたびに270円も引かれます（2026年12月に確認）。最低価格や禁止されていることは、選ぶカテゴリでも変わります。出す前に確認してください。</p><p>会社に勤めている人は、始める前に就業規則を確認してください。先にお金を払うよう言われる仕事の募集は、受けないほうが安全です。</p><p>回答から見た傾向です。収入を約束するものではなく、医学的な診断でもありません。眠れない日が続いているときは、始めるより先に休んでください。答えはこの画面の中だけで使い、どこにも送りません。</p><button id="again">もう一度やってみる</button></div></div>
 </main>
@@ -107,7 +107,7 @@ const Q=[
 // 9問目：いちばん避けたいこと → 決めごと
 const W=[['知らない人と、何度もやりとりすること','noteは、買う前のやりとりがなくても読んでもらえます。先に読んでもらう人は、知っている人1人で十分です。コメントには、週に1回だけまとめて返します。'],
 ['顔や声を出すこと','名前とアイコンだけで出せます。見出し画像も、題名の文字だけで十分です。'],
-['急な締め切り','「毎週出します」と約束しないで始めます。出す日は、書き終わったあとに決めてください。2週間という日数も目安なので、過ぎて大丈夫です。'],
+['急な締め切り','「毎週出します」と約束しないで始めます。出す日は、書き終わったあとに決めてください。ここに出てくる日数も目安なので、過ぎて大丈夫です。'],
 ['値段の話をすること','値段は、記事のページに書いてあるだけです。最初は500円と決めて、人に聞かれる前に迷いを終わらせます。']];
 
 // 8タイプ
@@ -197,7 +197,7 @@ op:'「まずセルを選んでください」。\nそのセルが、わから�
 toc:['始める前に開いておく画面','最初の3手順','数字を入れて合計を出す','止まったときの直し方','完成した表と、次に作るもの'],
 ot:[['人に教えると疲れる人の、伝え方メモ','1回に教えることを1つにした例を書く'],['初めてのnoteを出すまでの12手順','自分が止まった所と、直した順番を残す']],bad:['質問に、いつまでも無料で答える','初めての人が知らない言葉を使う','全部できるようになるまで書かない'],gr:'質問が届くたびに、止まった所へ答えを足します。同じ人が次に作りたいものが、2本目のテーマになります。'}];
 // AIに深掘りしてもらう質問（タイプ順）
-const ASK=['つい直したくなるのは、どんな文章や物を見たとき？','人の代わりに言葉にして、喜ばれたのはどんなとき？','どんな悩みなら、最後まで聞いても疲れにくい？','頼まれていないのに、いつも案が浮かぶのはどんな場面？','散らかっていると、つい並べ直したくなるのは何？','時間を忘れて調べたことは何？それを人に話したことはある？','「これは好き」とすぐわかる色や雰囲気は？それを使っているお店は？','人に教えて「わかった」と言われたのは何？自分はそこで、どうつまずいた？'];
+const ASK=['つい直したくなるのは、どんな文章や物を見たとき？','人の代わりに言葉にして、喜ばれたのはどんなとき？なければ、最近何度も書き直した返信は？','どんな悩みなら、最後まで聞いても疲れにくい？','頼まれていないのに、いつも案が浮かぶのはどんな場面？','散らかっていると、つい並べ直したくなるのは何？','時間を忘れて調べたことは何？それを人に話したことはある？','「これは好き」とすぐわかる色や雰囲気は？それを使っているお店は？','人に教えて「わかった」と言われたのは何？自分はそこで、どうつまずいた？'];
 // 1つ目のプロンプト。診断で選んだ答えが入る
 function prompt1(k){const t=T[k],a=A.map((x,i)=>x==null?'':'・'+Q[i][3].replace(/\n/g,'')+' '+Q[i][4]+' → '+Q[i][5].find(o=>o[0]===x)[1]).filter(Boolean).join('\n');
 const m=N[k];return `内向型でHSPの私が、自分の経験を1本のnoteにする手伝いをしてください。
@@ -238,9 +238,9 @@ const li=a=>a.map(x=>'<li>'+x+'</li>').join('');
 function sky(c,ink){document.documentElement.style.setProperty('--sky',c);document.documentElement.style.setProperty('--soft',ink)}
 function show(id){for(const x of['top','q','r'])$(x).hidden=x!==id;scrollTo(0,0)}
 function top3(){const p=Array(8).fill(0),last=[];A.forEach((a,i)=>{if(a!=null){p[a]++;last[a]=i}});const m=Math.max(...p);
- return m?p.map((_,i)=>i).filter(i=>p[i]===m).sort((a,b)=>last[b]-last[a]).slice(0,4):p.map((_,i)=>i)}
+ return m?p.map((_,i)=>i).filter(i=>p[i]===m).sort((a,b)=>last[b]-last[a]):p.map((_,i)=>i)}
 // i: 0〜7=質問、8=同点のときの1問、9=避けたいこと
-function ask(i){n=i;show('q');const c=i===9?['寝る前','#242c57',L,'小さな仕事を1つ、始めるとしたら。','いちばん避けたいのは？',W.map((w,k)=>[k,w[0]])]:i===8?['最後の1問の前に','#242c57',L,A.every(x=>x==null)?'近いものがなかったので、8つから選んでください。':'同じくらい近いタイプがありました。','いちばん「自分みたい」と思うのは？',top3().map(k=>[k,T[k].pick])]:Q[i];
+function ask(i){n=i;show('q');const c=i===9?['寝る前','#242c57',L,'小さな仕事を1つ、始めるとしたら。','いちばん避けたいのは？',W.map((w,k)=>[k,w[0]])]:i===8?['最後の1問の前に','#242c57',L,A.every(x=>x==null)?'近いものがなかったので、8つから選んでください。':'同じ点数のタイプがありました。あと1問だけ選んでください。','いちばん「自分みたい」と思うのは？',top3().map(k=>[k,T[k].pick])]:Q[i];
  sky(c[1],c[2]);const f=Math.min(i,7)/7;$('sun').style.left=(8+f*84)+'%';$('sun').style.top=(74-Math.sin(f*Math.PI)*46)+'px';$('sun').style.background=i>5?'#fff3b8':'#ff8a4c';
  $('time').textContent=c[0];$('num').textContent=i===8?'':(i===9?9:i+1)+' / 9';$('scene').textContent=c[3];$('ask').textContent=c[4];
  const on=i===9?worry:i===8?pick:A[i];
@@ -250,11 +250,11 @@ function next(){if(n<7)return ask(n+1);const t=top3();ask(t.length!==1&&n!==8?8:
 function type(){const t=top3();return t.length===1?t[0]:pick}
 function result(k){shown=k;const t=T[k];show('r');sky('#ffd873',D);
  $('tal').textContent='才能は、'+t.t;
- const SC=['チラシで、最初に目がいった所','友だちに返信する前にすること','わかりにくい資料で、手をつける所','知り合いのお店で、考えてしまうこと','自由な1時間に、していること','スマホで困った家族の助け方','買うまでに時間をかけたこと','人から言われたこと'],why=A.map((x,i)=>x===k?'<i>'+SC[i]+'</i>'+Q[i][5].find(o=>o[0]===k)[1]:0).filter(Boolean);if(pick===k&&why.length<2)why.push(t.pick);
- $('reah').textContent=why.length>1?'自分が選んだ、この答えから出しました':'自分が選んだ答えから出しました';$('rea').innerHTML=li(why.slice(0,2));
- $('name').textContent=t.n;$('desc').textContent=t.d;
- const m=N[k];$('sell').textContent='「'+m.t+'」';$('who').textContent=m.who;$('what').textContent=m.what;$('hour').textContent=m.h+'。1日30分なら、'+parseInt(m.h)*2+'日くらい';
- $('move').innerHTML=rows(m.mv.map((x,i)=>[['今日の30分','1週目','2週目','出したあと'][i],x]));
+ const SC=['チラシで、最初に目がいった所','友だちに返信する前にすること','わかりにくい資料で、手をつける所','知り合いのお店で、考えてしまうこと','自由な1時間に、していること','スマホで困った家族の助け方','買うまでに時間をかけたこと','人から言われたこと'],why=A.map((x,i)=>x===k?'<i>'+SC[i]+'</i>'+Q[i][5].find(o=>o[0]===k)[1]:0).filter(Boolean);if(pick===k&&!why.length)why.push(t.pick);
+ $('reah').textContent=A.every(x=>x==null)?'自分で選んだタイプです':why.length>1?'自分が選んだ、この答えから出しました':'自分が選んだ答えから出しました';$('rea').innerHTML=li(why.slice(0,2));
+ $('name').textContent=$('tn').textContent=t.n;$('desc').textContent=t.d;
+ const m=N[k];$('sell').textContent='「'+m.t+'」';$('who').textContent=m.who;$('what').textContent=m.what;$('hour').textContent=m.h+'。毎日30分なら'+parseInt(m.h)*2+'日、週3回なら'+Math.ceil(parseInt(m.h)*2/3)+'週間くらい';
+ $('move').innerHTML=rows(m.mv.map((x,i)=>[['今日の30分','次に書くもの','出すまで','出したあと'][i],x]));
  $('open').textContent=m.op;$('say').textContent='「'+m.t+'」という短いnoteを書いています。出す前に、1人だけ先に読んでもらえませんか？教えてほしいのは、わからなかった所を1つだけです。感想は、ひとことで大丈夫です。';
  $('alt').textContent=t.sell;$('altw').textContent=t.what;$('altp').textContent=t.price[0].toLocaleString('ja-JP');$('p1').textContent=prompt1(k);$('jobs').innerHTML=rows(m.ot);$('bad').innerHTML=li(m.bad);$('rule').textContent=W[worry][1];
  $('name').focus({preventScroll:true})}
